@@ -1,0 +1,16 @@
+{
+  "name": "gif-to-jpeg",
+  "version": "1.0.0",
+  "description": "Extract frames from GIF files with configurable output format and quality",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js"
+  },
+  "dependencies": {
+    "inquirer": "^9.2.12",
+    "sharp": "^0.33.2",
+    "glob": "^10.3.10",
+    "ora": "^8.0.1",
+    "chalk": "^5.3.0"
+  }
+}
